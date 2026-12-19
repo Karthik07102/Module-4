@@ -10,9 +10,19 @@ To write a Python program that merges **two dictionaries** and combines their ke
 3. Call the `merge()` function and print the merged dictionary.
 
 ## 🧾 Program
+      dict1 = {'a': 1, 'b': 2, 'c': 3}
+      dict2 = {'b': 20, 'd': 4}
 
-Add code here
+
+      def merge():
+          merged_dict = {**dict1, **dict2}
+          return merged_dict
+
+      result = merge()
+      print("Merged Dictionary:", result)
 
 ## Output
+<img width="662" height="370" alt="image" src="https://github.com/user-attachments/assets/a7cc04bb-6839-48e5-a2ca-b652ad21b486" />
 
 ## Result
+### Successfully wrote a Python program that merges two dictionaries and combines their key-value pair
